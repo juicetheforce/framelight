@@ -1,0 +1,7 @@
+{"ev": "start", "mapping": {"left": "ttyACM1", "right": "ttyACM0"}, "t_mono": 57905.422, "t_boot": 57905.422}
+{"ev": "opened", "side": "left", "tty": "ttyACM1", "wake_reply_ms": 1251, "reply_len": 32, "t_mono": 57906.674, "t_boot": 57906.674}
+{"ev": "opened", "side": "right", "tty": "ttyACM0", "wake_reply_ms": 1251, "reply_len": 32, "t_mono": 57907.927, "t_boot": 57907.927}
+{"ev": "write_error", "side": "left", "err": "SerialTimeoutException('Write timeout')", "t_mono": 58180.58, "t_boot": 58252.233}
+{"ev": "suspend_detected", "slept_s": 71.7, "t_mono": 58181.219, "t_boot": 58252.871}
+{"ev": "opened", "side": "left", "tty": "ttyACM1", "wake_reply_ms": 0, "reply_len": 32, "t_mono": 58181.222, "t_boot": 58252.874}
+{"ev": "end", "t_mono": 58206.355, "t_boot": 58278.007}
