@@ -1,0 +1,1 @@
+{"node": "/dev/hidraw4", "pid": "0012", "protocol_version": "0x000C", "report_len_used": 33, "original": {"brightness": 124, "effect": 2, "speed": 135, "colour_hue_sat": [187, 242]}, "set_ack_ms": 7.74, "changed_to": [211, 242], "read_back_after_set": [211, 242], "restored": {"brightness": 124, "effect": 2, "speed": 135, "colour_hue_sat": [187, 242]}, "restore_ok": true}

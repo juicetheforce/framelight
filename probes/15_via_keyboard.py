@@ -17,6 +17,7 @@ Modes:
   read          read protocol version and the four lighting values
   test <what>   what = brightness | effect | speed | colour: change that one
                 value slightly for HOLD seconds, read back, restore, read back
+Brightness does not round-trip exactly (see restore()).
 Originals are written to $TMPDIR/framelight-via-originals.json before any
 change, and restored on normal exit, exception, Ctrl-C or SIGTERM.
 Every read has a 1 s timeout (select on a non-blocking fd).
@@ -123,8 +124,19 @@ def main():
     json.dump(orig, open(ORIG_FILE, "w"))
 
     def restore():
-        v.set(BRIGHTNESS, orig["brightness"]); v.set(EFFECT, orig["effect"])
-        v.set(SPEED, orig["speed"]); v.set(COLOUR, orig["colour_hue_sat"])
+        # Only re-send values that differ: brightness does not round-trip
+        # (firmware reads back set-1 for many values), so re-sending an
+        # unchanged brightness would drift it. For brightness, step the set
+        # value up until the read-back matches the original.
+        now = v.read_all()
+        for key, vid in (("effect", EFFECT), ("speed", SPEED), ("colour_hue_sat", COLOUR)):
+            if now[key] != orig[key]:
+                v.set(vid, orig[key])
+        if now["brightness"] != orig["brightness"]:
+            for cand in range(orig["brightness"], min(255, orig["brightness"] + 3) + 1):
+                v.set(BRIGHTNESS, cand)
+                if v.get(BRIGHTNESS) == orig["brightness"]:
+                    break
         return v.read_all()
 
     def on_term(*_):
