@@ -1,0 +1,18 @@
+version_query 16.51
+stage_col 17.12
+flush 17.13
+brightness_set_51 32.18
+draw_bw_blank 17.18
+{
+ "query_only_ms": 12.82,
+ "version_query": 16.51,
+ "stage_col": 17.12,
+ "flush": 17.13,
+ "brightness_set_51": 32.18,
+ "draw_bw_blank": 17.18,
+ "frame_ms_single_module": 170.9,
+ "frame_ms_each_when_both_in_parallel": {
+  "0:4.2:1.0": 169.7,
+  "0:3.3:1.0": 170.8
+ }
+}

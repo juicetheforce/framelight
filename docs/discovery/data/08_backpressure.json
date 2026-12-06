@@ -1,0 +1,12 @@
+{
+ "port": "3.3",
+ "target_fps": 20.0,
+ "seconds": 10.0,
+ "frames_sent": 60,
+ "frames_skipped": 0,
+ "effective_fps": 6.0,
+ "out_waiting_max": 0,
+ "out_waiting_nonzero_fraction": 0.0,
+ "final_query_ms": 38.1,
+ "reply_ok": true
+}

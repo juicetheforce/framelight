@@ -1,0 +1,37 @@
+{
+ "port": "3.3",
+ "bare_query_rtt_ms": {
+  "median": 12.93,
+  "p95": 25.42
+ },
+ "separate": {
+  "bytes_per_frame": 346,
+  "writes_per_frame": 10,
+  "write_call_ms": {
+   "median": 137.696,
+   "p95": 138.243,
+   "max": 152.165
+  },
+  "confirmed_ms": {
+   "median": 175.78,
+   "p95": 176.58
+  },
+  "sustained_fps": 5.9,
+  "sustained_reply_ok": true
+ },
+ "padded": {
+  "bytes_per_frame": 640,
+  "writes_per_frame": 1,
+  "write_call_ms": {
+   "median": 139.917,
+   "p95": 140.586,
+   "max": 152.183
+  },
+  "confirmed_ms": {
+   "median": 178.02,
+   "p95": 178.64
+  },
+  "sustained_fps": 5.9,
+  "sustained_reply_ok": true
+ }
+}
