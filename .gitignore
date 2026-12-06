@@ -224,3 +224,4 @@ __marimo__/
 
 # Framelight discovery: upstream reference clones (read-only, not ours)
 /reference/
+.venv-*/

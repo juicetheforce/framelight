@@ -95,6 +95,8 @@ try:
 except KeyboardInterrupt:
     pass
 finally:
+    signal.signal(signal.SIGTERM, signal.SIG_IGN)  # a 2nd SIGTERM must not abort parking
+    signal.signal(signal.SIGINT, signal.SIG_IGN)
     if httpd:
         httpd.shutdown()
     deck._stop.set()

@@ -10,6 +10,9 @@
                        GPU's PCI runtime-PM status before and after (sysfs,
                        not nvidia-smi). Leaves the window open; state saved
                        to $TMPDIR/framelight-window.json.
+  16_window.py start <url> [WxH]
+                       same, but for any page (used for the upstream app's
+                       own UI served by 12_oldapp.py run --serve)
   16_window.py exit [timeout_s]
                        after the user closes the window with its own close
                        button: polls until every process of that tree is
@@ -61,9 +64,11 @@ def gpu_nodes(procs):
 
 
 if sys.argv[1] == "start":
+    page = sys.argv[2] if len(sys.argv) > 2 else PAGE
+    size = sys.argv[3] if len(sys.argv) > 3 else "420,480"
     before = nvidia_pm()
-    p = subprocess.Popen(["chromium-browser", f"--app={PAGE}", f"--user-data-dir={PROFILE}", "--no-first-run",
-                          "--no-default-browser-check", "--window-size=420,480"],
+    p = subprocess.Popen(["chromium-browser", f"--app={page}", f"--user-data-dir={PROFILE}", "--no-first-run",
+                          "--no-default-browser-check", f"--window-size={size}"],
                          stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)
     time.sleep(10)
     procs = tree(p.pid)

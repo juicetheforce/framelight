@@ -1,0 +1,72 @@
+{
+ "launcher_pid_alive": true,
+ "process_count": 11,
+ "process_types": [
+  "browser",
+  "gpu-process",
+  "renderer",
+  "utility",
+  "zygote"
+ ],
+ "rss_mb_total": 1062,
+ "gpu_device_nodes_open": [
+  "/dev/dri/renderD128"
+ ],
+ "nvidia_before": {
+  "runtime_status": "active",
+  "runtime_active_ms": 59746315,
+  "runtime_suspended_ms": 0
+ },
+ "nvidia_after": {
+  "runtime_status": "active",
+  "runtime_active_ms": 59817001,
+  "runtime_suspended_ms": 0
+ },
+ "summary": {
+  "ppt_w": {
+   "mean": 12.23,
+   "median": 12.23,
+   "max": 13.45
+  },
+  "fan1_rpm": {
+   "mean": 2042.63,
+   "median": 2043.0,
+   "max": 2052
+  },
+  "fan2_rpm": {
+   "mean": 2114.88,
+   "median": 2114.0,
+   "max": 2123
+  },
+  "tctl_c": {
+   "mean": 51.88,
+   "median": 51.75,
+   "max": 53.75
+  },
+  "apu_c": {
+   "mean": 51.9,
+   "median": 52.0,
+   "max": 52.0
+  },
+  "cpu_c": {
+   "mean": 51.5,
+   "median": 51.0,
+   "max": 54.0
+  },
+  "proc_cpu_pct": {
+   "mean": 7.82,
+   "median": 6.92,
+   "max": 24.75
+  },
+  "proc_wakeups_per_s": {
+   "mean": 921.86,
+   "median": 868.43,
+   "max": 1900.24
+  },
+  "sys_cpu_pct": {
+   "mean": 1.18,
+   "median": 1.2,
+   "max": 1.8
+  }
+ }
+}

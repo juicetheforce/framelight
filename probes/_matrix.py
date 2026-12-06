@@ -133,6 +133,10 @@ class SafeMatrices:
         raise KeyboardInterrupt("SIGTERM")
 
     def __exit__(self, *exc):
+        # Ignore further SIGTERM/SIGINT while parking: a repeated signal
+        # (e.g. from both `timeout` and pkill) must not abort the cleanup.
+        old_int = signal.signal(signal.SIGINT, signal.SIG_IGN)
+        signal.signal(signal.SIGTERM, signal.SIG_IGN)
         for s in self.ports.values():
             park(s)
             try:
@@ -140,6 +144,7 @@ class SafeMatrices:
             except Exception:  # noqa: BLE001
                 pass
         signal.signal(signal.SIGTERM, self._old)
+        signal.signal(signal.SIGINT, old_int)
         return False
 
 

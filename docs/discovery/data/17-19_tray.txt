@@ -1,0 +1,18 @@
+# tray_a (user confirmed by eye: icon, menu, Say hello, Quit all worked)
+{"ev": "starting", "backend": "pystray._appindicator", "import_s": 0.103}
+{"ev": "menu_click", "item": "Say hello"}
+{"ev": "menu_click", "item": "Quit"}
+{"ev": "quit_via_menu"}
+{"ev": "end", "cpu_s": 0.144, "maxrss_mb": 58.5}
+# tray_b (user confirmed by eye: icon, menu, Say hello, Quit all worked)
+{"ev": "registered", "bus_name": "org.kde.StatusNotifierItem-<pid>-1", "import_s": 0.01}
+{"ev": "menu_click", "item": "Say hello"}
+{"ev": "menu_click", "item": "Quit"}
+{"ev": "quit_via_menu"}
+{"ev": "end", "cpu_s": 0.055, "maxrss_mb": 27.4}
+# tray_c (user confirmed by eye: icon, menu, Say hello, Quit all worked)
+{"ev": "starting", "tray_available": true, "import_s": 0.08}
+{"ev": "menu_click", "item": "Say hello"}
+{"ev": "menu_click", "item": "Quit"}
+{"ev": "quit_via_menu"}
+{"ev": "end", "cpu_s": 0.139, "maxrss_mb": 79.2}

@@ -1,0 +1,10 @@
+{
+ "all_exited": true,
+ "seconds_waited": 15.05,
+ "survivors": 0,
+ "nvidia_now": {
+  "runtime_status": "active",
+  "runtime_active_ms": 59835826,
+  "runtime_suspended_ms": 0
+ }
+}
