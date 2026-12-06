@@ -221,3 +221,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Framelight discovery: upstream reference clones (read-only, not ours)
+/reference/

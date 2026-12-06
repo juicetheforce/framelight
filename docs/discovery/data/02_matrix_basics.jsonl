@@ -1,0 +1,2 @@
+{"by_path": "0:3.3:1.0", "tty": "ttyACM0", "unsolicited_bytes_in_1s": 0, "version_rtt_ms": 1251.37, "version_raw_len": 32, "version": "0.2.0", "brightness_rtt_ms": 25.25, "brightness_raw_len": 32, "brightness": 51, "sleeping_rtt_ms": 12.38, "sleeping_raw_len": 32, "sleeping": 0}
+{"by_path": "0:4.2:1.0", "tty": "ttyACM1", "unsolicited_bytes_in_1s": 0, "version_rtt_ms": 1251.81, "version_raw_len": 32, "version": "0.2.0", "brightness_rtt_ms": 24.53, "brightness_raw_len": 32, "brightness": 51, "sleeping_rtt_ms": 13.3, "sleeping_raw_len": 32, "sleeping": 0}

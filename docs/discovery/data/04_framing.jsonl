@@ -1,0 +1,1 @@
+{"port": "0:3.3:1.0", "N": 10, "A_separate_b2b": [10, 10, 10], "B_separate_5ms": [10, 10, 10], "C_concatenated": [1, 1, 1], "D_padded64": [10, 10, 10]}

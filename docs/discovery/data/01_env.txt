@@ -1,0 +1,51 @@
+date: 2026-12-05
+NAME="Fedora Linux"
+VERSION="45 (KDE Plasma Desktop Edition)"
+kernel: 7.3.6-300.fc45.x86_64
+session: wayland desktop: KDE
+plasma: plasmashell 6.8.4
+python: Python 3.15.2
+secureboot: SecureBoot enabled
+nvidia driver: 620.73.04
+
+## lsusb -d 32ac:
+Bus 001 Device 002: ID 32ac:001c Framework Laptop Webcam Module (2nd Gen)
+Bus 003 Device 005: ID 32ac:0002 Framework HDMI Expansion Card
+Bus 003 Device 007: ID 32ac:0020 Framework Computer Inc LED Matrix Input Module
+Bus 003 Device 010: ID 32ac:0020 Framework Computer Inc LED Matrix Input Module
+Bus 003 Device 011: ID 32ac:0012 Framework Laptop 16 Keyboard Module - ANSI
+
+## sysfs (port, pid, bcdDevice, product, runtime pm)
+1-1 pid=001c bcd=0111 product='Laptop Webcam Module (2nd Gen)' power/control=auto status=suspended
+3-2.1 pid=0002 bcd=0000 product='HDMI Expansion Card' power/control=auto status=suspended
+3-3.3 pid=0020 bcd=0020 product='LED Matrix Input Module' power/control=on status=active
+3-4.2 pid=0020 bcd=0020 product='LED Matrix Input Module' power/control=on status=active
+3-4.3 pid=0012 bcd=0031 product='Laptop 16 Keyboard Module - ANSI' power/control=on status=active
+
+## /dev/serial
+lrwxrwxrwx. 1 root root 13 Dec  5 20:48 usb-Framework_Computer_Inc_LED_Matrix_Input_Module_<serial>-if00 -> ../../ttyACM1
+lrwxrwxrwx. 1 root root 13 Dec  5 20:43 pci-0000:c5:00.0-usb-0:3.3:1.0 -> ../../ttyACM0
+lrwxrwxrwx. 1 root root 13 Dec  5 20:43 pci-0000:c5:00.0-usb-0:4.2:1.0 -> ../../ttyACM1
+lrwxrwxrwx. 1 root root 13 Dec  5 20:43 pci-0000:c5:00.0-usbv2-0:3.3:1.0 -> ../../ttyACM0
+lrwxrwxrwx. 1 root root 13 Dec  5 20:43 pci-0000:c5:00.0-usbv2-0:4.2:1.0 -> ../../ttyACM1
+
+## tty perms
+crw-rw----+ 1 root dialout 166, 0 Dec  5 20:48 /dev/ttyACM0
+crw-rw----+ 1 root dialout 166, 1 Dec  5 20:48 /dev/ttyACM1
+user groups: <user> wheel dialout
+
+## udev rules mentioning 32ac
+--- /etc/udev/rules.d/50-framework-led-matrix.rules
+# Framework Laptop 16 Input Modules
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="32ac", ATTRS{idProduct}=="0020", MODE="0660", TAG+="uaccess"
+--- /etc/udev/rules.d/50-framework-qmk.rules
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="32ac", ATTRS{idProduct}=="0012", TAG+="uaccess" 
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="32ac", ATTRS{idProduct}=="0013", TAG+="uaccess"
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="32ac", ATTRS{idProduct}=="0014", TAG+="uaccess"
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="32ac", ATTRS{idProduct}=="0018", TAG+="uaccess"
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="32ac", ATTRS{idProduct}=="0019", TAG+="uaccess"
+
+## port 43173
+not listening
+## matrix_deck processes
+none
