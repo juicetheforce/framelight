@@ -1,0 +1,5 @@
+{"node": "/dev/hidraw2", "vidpid": "32ac:0002", "product": "HDMI Expansion Card", "bcdDevice": "0000", "interface": 1, "usage_pages": ["0xFFEE"], "user_rw": false}
+{"node": "/dev/hidraw3", "vidpid": "32ac:0012", "product": "Laptop 16 Keyboard Module - ANSI", "bcdDevice": "0031", "interface": 0, "usage_pages": ["0x0001", "0x0007", "0x0007", "0x0008"], "user_rw": true}
+{"node": "/dev/hidraw4", "vidpid": "32ac:0012", "product": "Laptop 16 Keyboard Module - ANSI", "bcdDevice": "0031", "interface": 1, "usage_pages": ["0xFF60"], "user_rw": true}
+{"node": "/dev/hidraw5", "vidpid": "32ac:0012", "product": "Laptop 16 Keyboard Module - ANSI", "bcdDevice": "0031", "interface": 2, "usage_pages": ["0x0001", "0x000C", "0x0001", "0x0001", "0x0007", "0x0007", "0x0008"], "user_rw": true}
+{"node": "/dev/hidraw6", "vidpid": "32ac:0012", "product": "Laptop 16 Keyboard Module - ANSI", "bcdDevice": "0031", "interface": 3, "usage_pages": ["0xFF31"], "user_rw": true}

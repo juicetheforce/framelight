@@ -1,0 +1,1 @@
+13_load.json: first run; its proc_wakeups_per_s counted only each process's MAIN thread (psutil limitation) - superseded by 13_load_rerun_thread_wakeups.json for wakeups. CPU %, power, fans, temps in both are valid.

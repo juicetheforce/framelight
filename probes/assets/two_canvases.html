@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Framelight window probe</title>
+<style>body{background:#111;color:#ccc;font:14px sans-serif;display:flex;gap:24px;align-items:center;justify-content:center;height:100vh;margin:0}
+canvas{image-rendering:pixelated;width:90px;height:340px;background:#000}</style></head>
+<body><canvas id="l" width="9" height="34"></canvas><div>Framelight window probe<br>two 9×34 canvases, 20 fps<br>(slow gradient, no flashing)</div><canvas id="r" width="9" height="34"></canvas>
+<script>
+// Redraw both canvases at 20 fps with a slowly moving soft bar, like a live preview would.
+const cs = [document.getElementById('l'), document.getElementById('r')].map(c => c.getContext('2d'));
+const img = cs.map(c => c.createImageData(9, 34));
+let t0 = performance.now();
+setInterval(() => {
+  const t = (performance.now() - t0) / 1000;
+  img.forEach((im, k) => {
+    const pos = 3 + ((t * 3 + k * 14) % 28);
+    for (let y = 0; y < 34; y++) {
+      const v = Math.max(0, 1 - Math.abs(y - pos) / 4) * 200;
+      for (let x = 0; x < 9; x++) { const i = (y * 9 + x) * 4; im.data[i] = im.data[i+1] = im.data[i+2] = v; im.data[i+3] = 255; }
+    }
+    cs[k].putImageData(im, 0, 0);
+  });
+}, 50);
+</script></body></html>

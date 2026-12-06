@@ -100,6 +100,8 @@ def send_frame(s: serial.Serial, pixels, combined: bool = False) -> None:
 
 def park(s: serial.Serial) -> None:
     """Leave the panel blank and asleep. Best effort, never raises."""
+    if not getattr(s, "is_open", True):
+        return
     try:
         s.write_timeout = 8.0  # a sleeping panel blocks USB during its wake fade
         s.reset_output_buffer()

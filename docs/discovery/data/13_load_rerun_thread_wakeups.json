@@ -1,0 +1,3630 @@
+{
+"ours_full_20fps_bar": {
+"main": {
+"summary": {
+"ppt_w": {
+"mean": 14.26,
+"median": 14.17,
+"max": 15.87
+},
+"fan1_rpm": {
+"mean": 2395.43,
+"median": 2397.0,
+"max": 2403
+},
+"fan2_rpm": {
+"mean": 2288.15,
+"median": 2286.0,
+"max": 2296
+},
+"tctl_c": {
+"mean": 53.34,
+"median": 53.38,
+"max": 54.0
+},
+"apu_c": {
+"mean": 52.95,
+"median": 53.0,
+"max": 53.0
+},
+"cpu_c": {
+"mean": 52.95,
+"median": 53.0,
+"max": 54.0
+},
+"proc_cpu_pct": {
+"mean": 0.68,
+"median": 0.99,
+"max": 1.99
+},
+"proc_wakeups_per_s": {
+"mean": 138.64,
+"median": 138.74,
+"max": 140.68
+},
+"sys_cpu_pct": {
+"mean": 1.38,
+"median": 1.3,
+"max": 2.8
+}
+},
+"samples": [
+{
+"ppt_w": 14.656,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9925617767841236,
+"proc_wakeups_per_s": 136.97352519620893,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 14.23,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.5,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 138.6813232595254,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.772,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9887340977206553,
+"proc_wakeups_per_s": 138.42277368089182,
+"sys_cpu_pct": 1.1
+},
+{
+"ppt_w": 13.95,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 139.8348547388506,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 14.398,
+"fan1_rpm": 2403,
+"fan2_rpm": 2291,
+"tctl_c": 53.75,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9913537014954965,
+"proc_wakeups_per_s": 137.79816450787408,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 14.449,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.75,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 139.94852877764097,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 14.795,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.875,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 1.9827736506324125,
+"proc_wakeups_per_s": 138.79415554426885,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 14.549,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 54.0,
+"apu_c": 53.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 139.7467181709188,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 14.109,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.875,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.991617195468936,
+"proc_wakeups_per_s": 137.83479017018198,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.898,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.625,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9884215557633961,
+"proc_wakeups_per_s": 139.3674393626391,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 15.122,
+"fan1_rpm": 2403,
+"fan2_rpm": 2291,
+"tctl_c": 54.0,
+"apu_c": 53.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 0.991846233455119,
+"proc_wakeups_per_s": 138.85847268371654,
+"sys_cpu_pct": 2.6
+},
+{
+"ppt_w": 14.55,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.625,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9902003495598948,
+"proc_wakeups_per_s": 137.63784858882562,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 14.047,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9900274808987102,
+"proc_wakeups_per_s": 140.58390228761672,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 14.39,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 137.85037761517154,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 14.094,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9855162510275192,
+"proc_wakeups_per_s": 138.95779139488008,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.542,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.5,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9892514701672852,
+"proc_wakeups_per_s": 139.48445729358707,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 14.159,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.5,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9915479441870734,
+"proc_wakeups_per_s": 137.82516424200347,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.88,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 139.29816368875748,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.159,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9927809713245949,
+"proc_wakeups_per_s": 137.99655501411854,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 14.148,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 137.87958620872345,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.584,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.5,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9866910337771206,
+"proc_wakeups_per_s": 138.13674472879677,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 14.18,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 138.6506933246957,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.925,
+"fan1_rpm": 2403,
+"fan2_rpm": 2291,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 1.9826980685784075,
+"proc_wakeups_per_s": 138.7888648004886,
+"sys_cpu_pct": 1.1
+},
+{
+"ppt_w": 14.177,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 136.94111134736073,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 14.689,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.5,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9917864009096026,
+"proc_wakeups_per_s": 138.85009612734424,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.104,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 137.92116054586648,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.065,
+"fan1_rpm": 2391,
+"fan2_rpm": 2286,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9909583110647004,
+"proc_wakeups_per_s": 138.73416354905794,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 14.065,
+"fan1_rpm": 2391,
+"fan2_rpm": 2291,
+"tctl_c": 53.125,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9920119881392614,
+"proc_wakeups_per_s": 136.89765436321795,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 14.405,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.625,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 140.23818709379665,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 14.135,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.625,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9903151280398814,
+"proc_wakeups_per_s": 138.64411792558406,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 14.193,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.5,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 137.5864701763732,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.248,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.75,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9898626238467145,
+"proc_wakeups_per_s": 139.57062996238662,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.828,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.5,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9886985164943224,
+"proc_wakeups_per_s": 140.39518934219365,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.886,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 138.74218155790248,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 14.211,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9907175972919309,
+"proc_wakeups_per_s": 140.68189881545405,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.955,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9925133349448901,
+"proc_wakeups_per_s": 138.9518668922845,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.006,
+"fan1_rpm": 2391,
+"fan2_rpm": 2291,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 140.49866484652048,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.963,
+"fan1_rpm": 2403,
+"fan2_rpm": 2296,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9913355940700495,
+"proc_wakeups_per_s": 136.8043119816667,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.147,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 139.72659095465815,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 13.987,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.125,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 1.9852091298983519,
+"proc_wakeups_per_s": 137.9720345279357,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 13.988,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.125,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 138.85877623358965,
+"sys_cpu_pct": 1.1
+},
+{
+"ppt_w": 14.074,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.0,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 136.99083251028037,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.325,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 52.5,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 1.9796253220377862,
+"proc_wakeups_per_s": 138.57377254264492,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 13.577,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 52.75,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 137.93458854881703,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 14.417,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.125,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9932889790933249,
+"proc_wakeups_per_s": 140.0537460521587,
+"sys_cpu_pct": 1.7
+},
+{
+"ppt_w": 14.899,
+"fan1_rpm": 2403,
+"fan2_rpm": 2291,
+"tctl_c": 53.5,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 136.83310384729128,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 14.505,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.125,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.992012600242033,
+"proc_wakeups_per_s": 138.8817640338845,
+"sys_cpu_pct": 1.1
+},
+{
+"ppt_w": 14.369,
+"fan1_rpm": 2403,
+"fan2_rpm": 2291,
+"tctl_c": 53.0,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9920798239791879,
+"proc_wakeups_per_s": 137.89909553310778,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 14.439,
+"fan1_rpm": 2403,
+"fan2_rpm": 2291,
+"tctl_c": 52.875,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9842069894698322,
+"proc_wakeups_per_s": 137.78897852577637,
+"sys_cpu_pct": 1.1
+},
+{
+"ppt_w": 14.008,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 52.75,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 139.0266826746974,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.934,
+"fan1_rpm": 2391,
+"fan2_rpm": 2291,
+"tctl_c": 52.875,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9901421889235794,
+"proc_wakeups_per_s": 139.61004863822458,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.742,
+"fan1_rpm": 2397,
+"fan2_rpm": 2280,
+"tctl_c": 52.875,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 140.5834993588867,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 14.098,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.0,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 1.98345981554133,
+"proc_wakeups_per_s": 138.842187087893,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 14.196,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.0,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9899763214459721,
+"proc_wakeups_per_s": 139.58666132388194,
+"sys_cpu_pct": 1.1
+},
+{
+"ppt_w": 14.773,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.125,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 137.24059317646223,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.66,
+"fan1_rpm": 2391,
+"fan2_rpm": 2286,
+"tctl_c": 53.25,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9915101025360618,
+"proc_wakeups_per_s": 139.80292445758536,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.504,
+"fan1_rpm": 2249,
+"fan2_rpm": 2286,
+"tctl_c": 53.125,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 137.62288363322153,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.196,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 52.875,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9919924376574819,
+"proc_wakeups_per_s": 138.87894127204734,
+"sys_cpu_pct": 1.1
+},
+{
+"ppt_w": 15.462,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.75,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9916614795827301,
+"proc_wakeups_per_s": 136.84928418241662,
+"sys_cpu_pct": 2.8
+},
+{
+"ppt_w": 15.865,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 54.0,
+"apu_c": 53.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 137.9412877874111,
+"sys_cpu_pct": 2.7
+}
+]
+},
+"child_output": [
+"{\"mode\": \"full\", \"fps\": 20.0, \"anim\": \"bar\", \"elapsed_s\": 66.1, \"per_module\": {\"0:3.3:1.0\": {\"frames_in\": 1321, \"frames_sent\": 391, \"frames_dropped\": 929, \"commands\": 3910, \"timeouts\": 0, \"keepalives\": 0, \"sent_fps\": 5.91, \"commands_per_s\": 59.13}, \"0:4.2:1.0\": {\"frames_in\": 1321, \"frames_sent\": 391, \"frames_dropped\": 929, \"commands\": 3910, \"timeouts\": 0, \"keepalives\": 0, \"sent_fps\": 5.91, \"commands_per_s\": 59.13}}}"
+]
+},
+"ours_changed_20fps_static": {
+"main": {
+"summary": {
+"ppt_w": {
+"mean": 13.61,
+"median": 13.62,
+"max": 14.4
+},
+"fan1_rpm": {
+"mean": 2387.95,
+"median": 2397.0,
+"max": 2403
+},
+"fan2_rpm": {
+"mean": 2278.98,
+"median": 2286.0,
+"max": 2291
+},
+"tctl_c": {
+"mean": 52.65,
+"median": 52.5,
+"max": 53.5
+},
+"apu_c": {
+"mean": 52.57,
+"median": 53.0,
+"max": 53.0
+},
+"cpu_c": {
+"mean": 52.25,
+"median": 52.0,
+"max": 53.0
+},
+"proc_cpu_pct": {
+"mean": 0.53,
+"median": 0.98,
+"max": 1.98
+},
+"proc_wakeups_per_s": {
+"mean": 100.23,
+"median": 100.19,
+"max": 111.76
+},
+"sys_cpu_pct": {
+"mean": 1.34,
+"median": 1.3,
+"max": 2.3
+}
+},
+"samples": [
+{
+"ppt_w": 13.32,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 52.25,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9926029402506062,
+"proc_wakeups_per_s": 102.23810284581242,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 13.614,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 52.5,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 99.13799562391623,
+"sys_cpu_pct": 1.1
+},
+{
+"ppt_w": 13.881,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 52.625,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 102.04762401669463,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.396,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.125,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9921252577712346,
+"proc_wakeups_per_s": 97.22827526158112,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.664,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 52.75,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9890840823226013,
+"proc_wakeups_per_s": 98.90840823226004,
+"sys_cpu_pct": 1.1
+},
+{
+"ppt_w": 13.605,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 52.625,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9923841197516785,
+"proc_wakeups_per_s": 88.32218665789931,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.832,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 52.75,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 99.37506805898221,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.886,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.125,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9926759711730353,
+"proc_wakeups_per_s": 101.25294905964964,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.694,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 107.0425887143225,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.599,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 52.875,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9880521629981905,
+"proc_wakeups_per_s": 100.78132062581548,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 12.863,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 52.25,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 97.99522322593293,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 13.052,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 51.875,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9879078898650923,
+"proc_wakeups_per_s": 99.77869687637423,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 13.397,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 52.125,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 111.75750884960156,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.686,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 52.25,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9917119587049839,
+"proc_wakeups_per_s": 96.19605999438348,
+"sys_cpu_pct": 1.0
+},
+{
+"ppt_w": 12.691,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 52.0,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 93.2860345886052,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 12.648,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 51.875,
+"apu_c": 53.0,
+"cpu_c": 51.0,
+"proc_cpu_pct": 0.9923910756258191,
+"proc_wakeups_per_s": 97.25432541133046,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 13.804,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 52.375,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 99.23548269646213,
+"sys_cpu_pct": 1.6
+},
+{
+"ppt_w": 14.081,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 52.625,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9919693622414285,
+"proc_wakeups_per_s": 100.18890558638418,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.716,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 52.5,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9891139963195907,
+"proc_wakeups_per_s": 103.85696961355694,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.641,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 52.625,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 101.19654095583188,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.484,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 52.375,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9876637001338159,
+"proc_wakeups_per_s": 97.7787063132477,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.479,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 52.25,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 99.10954395897409,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 13.783,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 52.375,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9913079334844784,
+"proc_wakeups_per_s": 100.12210128193252,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.781,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 52.375,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 98.18650390146009,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.786,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 52.625,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 104.95482781307508,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.289,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 52.375,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9906085583487018,
+"proc_wakeups_per_s": 103.02329006826488,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 13.579,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 52.5,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 95.21276269252212,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.896,
+"fan1_rpm": 2403,
+"fan2_rpm": 2291,
+"tctl_c": 52.625,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 1.9799056210671782,
+"proc_wakeups_per_s": 99.9852338638924,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.45,
+"fan1_rpm": 2403,
+"fan2_rpm": 2291,
+"tctl_c": 52.375,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 103.12448508412012,
+"sys_cpu_pct": 1.1
+},
+{
+"ppt_w": 13.699,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 52.5,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9913390150216044,
+"proc_wakeups_per_s": 105.08193559229026,
+"sys_cpu_pct": 1.7
+},
+{
+"ppt_w": 13.643,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 52.375,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 99.19013949056352,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.948,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 52.5,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9922188806244749,
+"proc_wakeups_per_s": 101.20632582369635,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 13.827,
+"fan1_rpm": 2403,
+"fan2_rpm": 2291,
+"tctl_c": 52.5,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 101.0905504882628,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.327,
+"fan1_rpm": 2403,
+"fan2_rpm": 2291,
+"tctl_c": 53.0,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9894203635348069,
+"proc_wakeups_per_s": 97.9526159899458,
+"sys_cpu_pct": 1.6
+},
+{
+"ppt_w": 13.634,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 52.75,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 102.76206456075951,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.397,
+"fan1_rpm": 2403,
+"fan2_rpm": 2291,
+"tctl_c": 53.125,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.99246313766887,
+"proc_wakeups_per_s": 99.24631376688718,
+"sys_cpu_pct": 2.3
+},
+{
+"ppt_w": 13.541,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 52.375,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 96.21683231703398,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.404,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 52.25,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9897332632826182,
+"proc_wakeups_per_s": 96.9938598016965,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.198,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 52.25,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 96.23158922071528,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 13.401,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 52.375,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9922210130540154,
+"proc_wakeups_per_s": 88.3076701618073,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 13.457,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 52.375,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 100.07051315126567,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.468,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 52.375,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9918132796125353,
+"proc_wakeups_per_s": 98.18951468164146,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.216,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 52.25,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 103.23293459636162,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.487,
+"fan1_rpm": 2391,
+"fan2_rpm": 2286,
+"tctl_c": 52.5,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9921514017965465,
+"proc_wakeups_per_s": 101.19944298324765,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.437,
+"fan1_rpm": 2391,
+"fan2_rpm": 2286,
+"tctl_c": 52.5,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 98.19799010802339,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.713,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 52.625,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9914474392796537,
+"proc_wakeups_per_s": 97.16184904940597,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.209,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.5,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 104.98336066208351,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.938,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.125,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9903523312442141,
+"proc_wakeups_per_s": 102.00629011815396,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.963,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 99.15137606334753,
+"sys_cpu_pct": 1.6
+},
+{
+"ppt_w": 13.543,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.125,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9837696318722257,
+"proc_wakeups_per_s": 100.34450245096693,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.262,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.0,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 100.18246589621312,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.706,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.125,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9894332134292351,
+"proc_wakeups_per_s": 105.86935383692865,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.453,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.125,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9900610886053098,
+"proc_wakeups_per_s": 102.96635321495214,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.607,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.0,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 101.06746925971984,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.954,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9916016044285255,
+"proc_wakeups_per_s": 104.11816846499508,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.773,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.375,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 103.92727081658,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.887,
+"fan1_rpm": 2244,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9835564034214861,
+"proc_wakeups_per_s": 105.24053516609892,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.334,
+"fan1_rpm": 2239,
+"fan2_rpm": 2114,
+"tctl_c": 53.0,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 101.21814449126155,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.268,
+"fan1_rpm": 2239,
+"fan2_rpm": 2109,
+"tctl_c": 52.875,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9895767054428355,
+"proc_wakeups_per_s": 100.93682395516913,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.107,
+"fan1_rpm": 2239,
+"fan2_rpm": 2114,
+"tctl_c": 52.5,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 101.10500164053033,
+"sys_cpu_pct": 1.3
+}
+]
+},
+"child_output": [
+"{\"mode\": \"changed\", \"fps\": 20.0, \"anim\": \"static\", \"elapsed_s\": 66.0, \"per_module\": {\"0:3.3:1.0\": {\"frames_in\": 1321, \"frames_sent\": 3, \"frames_dropped\": 1, \"commands\": 12, \"timeouts\": 0, \"keepalives\": 2, \"sent_fps\": 0.05, \"commands_per_s\": 0.18}, \"0:4.2:1.0\": {\"frames_in\": 1321, \"frames_sent\": 3, \"frames_dropped\": 2, \"commands\": 12, \"timeouts\": 0, \"keepalives\": 2, \"sent_fps\": 0.05, \"commands_per_s\": 0.18}}}"
+]
+},
+"ours_changed_20fps_fireflies": {
+"main": {
+"summary": {
+"ppt_w": {
+"mean": 15.36,
+"median": 13.92,
+"max": 46.77
+},
+"fan1_rpm": {
+"mean": 2345.03,
+"median": 2397.0,
+"max": 2403
+},
+"fan2_rpm": {
+"mean": 2247.38,
+"median": 2286.0,
+"max": 2291
+},
+"tctl_c": {
+"mean": 54.57,
+"median": 53.88,
+"max": 65.25
+},
+"apu_c": {
+"mean": 52.63,
+"median": 53.0,
+"max": 53.0
+},
+"cpu_c": {
+"mean": 54.05,
+"median": 53.0,
+"max": 64.0
+},
+"proc_cpu_pct": {
+"mean": 1.02,
+"median": 0.99,
+"max": 2.97
+},
+"proc_wakeups_per_s": {
+"mean": 138.57,
+"median": 138.65,
+"max": 141.49
+},
+"sys_cpu_pct": {
+"mean": 2.53,
+"median": 1.4,
+"max": 29.5
+}
+},
+"samples": [
+{
+"ppt_w": 14.247,
+"fan1_rpm": 2244,
+"fan2_rpm": 2114,
+"tctl_c": 53.625,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.991390343920709,
+"proc_wakeups_per_s": 138.79464814889934,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.903,
+"fan1_rpm": 2239,
+"fan2_rpm": 2114,
+"tctl_c": 53.5,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 137.9395906382894,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 14.062,
+"fan1_rpm": 2239,
+"fan2_rpm": 2118,
+"tctl_c": 53.625,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9882092163226817,
+"proc_wakeups_per_s": 137.36108106885263,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.023,
+"fan1_rpm": 2234,
+"fan2_rpm": 2109,
+"tctl_c": 53.75,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9939065023531918,
+"proc_wakeups_per_s": 139.1469103294469,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.668,
+"fan1_rpm": 2244,
+"fan2_rpm": 2109,
+"tctl_c": 54.25,
+"apu_c": 52.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 138.88020025794677,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 14.031,
+"fan1_rpm": 2239,
+"fan2_rpm": 2114,
+"tctl_c": 54.125,
+"apu_c": 52.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 0.9910901550084744,
+"proc_wakeups_per_s": 137.76153154617782,
+"sys_cpu_pct": 1.1
+},
+{
+"ppt_w": 14.289,
+"fan1_rpm": 2239,
+"fan2_rpm": 2114,
+"tctl_c": 54.125,
+"apu_c": 52.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 0.990707659490756,
+"proc_wakeups_per_s": 138.6990723287057,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.461,
+"fan1_rpm": 2234,
+"fan2_rpm": 2118,
+"tctl_c": 54.375,
+"apu_c": 52.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 0.9893065087829418,
+"proc_wakeups_per_s": 137.5136047208288,
+"sys_cpu_pct": 1.6
+},
+{
+"ppt_w": 14.129,
+"fan1_rpm": 2239,
+"fan2_rpm": 2114,
+"tctl_c": 54.125,
+"apu_c": 52.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 1.9886068359258855,
+"proc_wakeups_per_s": 139.20247851481224,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 14.202,
+"fan1_rpm": 2239,
+"fan2_rpm": 2123,
+"tctl_c": 54.0,
+"apu_c": 52.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 139.39375805922714,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 14.13,
+"fan1_rpm": 2244,
+"fan2_rpm": 2118,
+"tctl_c": 53.875,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9908836867693139,
+"proc_wakeups_per_s": 138.7237161477038,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.791,
+"fan1_rpm": 2239,
+"fan2_rpm": 2105,
+"tctl_c": 53.75,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9908155716485829,
+"proc_wakeups_per_s": 138.7141800308015,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 15.18,
+"fan1_rpm": 2239,
+"fan2_rpm": 2114,
+"tctl_c": 54.75,
+"apu_c": 52.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 0.989810563421894,
+"proc_wakeups_per_s": 137.58366831564354,
+"sys_cpu_pct": 2.5
+},
+{
+"ppt_w": 14.833,
+"fan1_rpm": 2239,
+"fan2_rpm": 2109,
+"tctl_c": 54.5,
+"apu_c": 53.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 0.9903325224652182,
+"proc_wakeups_per_s": 138.6465531451304,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 15.257,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 54.5,
+"apu_c": 53.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 0.9929820911283588,
+"proc_wakeups_per_s": 138.02451066684173,
+"sys_cpu_pct": 1.8
+},
+{
+"ppt_w": 14.694,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 54.875,
+"apu_c": 53.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 0.9918517169597832,
+"proc_wakeups_per_s": 139.85109209132932,
+"sys_cpu_pct": 1.7
+},
+{
+"ppt_w": 14.05,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 54.5,
+"apu_c": 53.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 137.152230157469,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 13.822,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 54.25,
+"apu_c": 53.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 0.9927962909627572,
+"proc_wakeups_per_s": 137.99868444382352,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 14.162,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 54.0,
+"apu_c": 53.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 0.9908905921707263,
+"proc_wakeups_per_s": 138.72468290390157,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.353,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.75,
+"apu_c": 53.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 0.9909889032133099,
+"proc_wakeups_per_s": 137.74745754664997,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 14.208,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9914976075913128,
+"proc_wakeups_per_s": 138.80966506278367,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.393,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.625,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9922547855982321,
+"proc_wakeups_per_s": 137.9234151981549,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 14.317,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.5,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 137.75229617922747,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.274,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9915354591043485,
+"proc_wakeups_per_s": 138.81496427460868,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.338,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.993471753056631,
+"proc_wakeups_per_s": 138.09257367487157,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 43.405,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 61.625,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 2.9470592197279193,
+"proc_wakeups_per_s": 140.47648947369737,
+"sys_cpu_pct": 29.5
+},
+{
+"ppt_w": 46.771,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 65.25,
+"apu_c": 53.0,
+"cpu_c": 64.0,
+"proc_cpu_pct": 1.9806981970878426,
+"proc_wakeups_per_s": 138.64887379614885,
+"sys_cpu_pct": 25.5
+},
+{
+"ppt_w": 24.781,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 60.75,
+"apu_c": 52.0,
+"cpu_c": 63.0,
+"proc_cpu_pct": 0.9894588721345542,
+"proc_wakeups_per_s": 141.49261871524192,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 17.104,
+"fan1_rpm": 2403,
+"fan2_rpm": 2291,
+"tctl_c": 57.875,
+"apu_c": 52.0,
+"cpu_c": 59.0,
+"proc_cpu_pct": 1.9801342183173587,
+"proc_wakeups_per_s": 139.59946239137366,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 23.196,
+"fan1_rpm": 2249,
+"fan2_rpm": 2291,
+"tctl_c": 59.25,
+"apu_c": 53.0,
+"cpu_c": 58.0,
+"proc_cpu_pct": 1.9774395229958999,
+"proc_wakeups_per_s": 137.43204684821492,
+"sys_cpu_pct": 14.8
+},
+{
+"ppt_w": 17.682,
+"fan1_rpm": 2391,
+"fan2_rpm": 2291,
+"tctl_c": 58.125,
+"apu_c": 52.0,
+"cpu_c": 59.0,
+"proc_cpu_pct": 0.9899156892736983,
+"proc_wakeups_per_s": 139.57811218759136,
+"sys_cpu_pct": 1.8
+},
+{
+"ppt_w": 15.215,
+"fan1_rpm": 2249,
+"fan2_rpm": 2291,
+"tctl_c": 56.5,
+"apu_c": 52.0,
+"cpu_c": 57.0,
+"proc_cpu_pct": 0.9904883954034823,
+"proc_wakeups_per_s": 137.6778869610839,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.66,
+"fan1_rpm": 2239,
+"fan2_rpm": 2291,
+"tctl_c": 55.25,
+"apu_c": 52.0,
+"cpu_c": 55.0,
+"proc_cpu_pct": 1.9813505184309574,
+"proc_wakeups_per_s": 137.70386103095217,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.299,
+"fan1_rpm": 2244,
+"fan2_rpm": 2291,
+"tctl_c": 54.25,
+"apu_c": 52.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 0.989765541233875,
+"proc_wakeups_per_s": 138.56717577274236,
+"sys_cpu_pct": 1.6
+},
+{
+"ppt_w": 13.723,
+"fan1_rpm": 2239,
+"fan2_rpm": 2286,
+"tctl_c": 54.375,
+"apu_c": 53.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 138.92686774546684,
+"sys_cpu_pct": 1.6
+},
+{
+"ppt_w": 13.418,
+"fan1_rpm": 2239,
+"fan2_rpm": 2291,
+"tctl_c": 53.875,
+"apu_c": 53.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 0.9915958719764562,
+"proc_wakeups_per_s": 138.82342207670374,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.785,
+"fan1_rpm": 2391,
+"fan2_rpm": 2291,
+"tctl_c": 53.75,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 2.9723527677338413,
+"proc_wakeups_per_s": 137.71901157166786,
+"sys_cpu_pct": 1.6
+},
+{
+"ppt_w": 13.507,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.75,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9882271110899098,
+"proc_wakeups_per_s": 140.32824977476707,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.669,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.625,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9881551638902261,
+"proc_wakeups_per_s": 138.34172294463153,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.407,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.625,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9903122035291071,
+"proc_wakeups_per_s": 137.65339629054577,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.233,
+"fan1_rpm": 2403,
+"fan2_rpm": 2291,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.98971594083898,
+"proc_wakeups_per_s": 138.56023171745707,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.444,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9913109454400262,
+"proc_wakeups_per_s": 137.79222141616353,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.663,
+"fan1_rpm": 2391,
+"fan2_rpm": 2286,
+"tctl_c": 53.875,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9909037836889771,
+"proc_wakeups_per_s": 139.71743350014566,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.942,
+"fan1_rpm": 2397,
+"fan2_rpm": 2280,
+"tctl_c": 54.125,
+"apu_c": 53.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 0.9881122204858345,
+"proc_wakeups_per_s": 139.32382308850254,
+"sys_cpu_pct": 1.7
+},
+{
+"ppt_w": 13.56,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 54.0,
+"apu_c": 53.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 0.989846911574501,
+"proc_wakeups_per_s": 138.57856762043002,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.227,
+"fan1_rpm": 2391,
+"fan2_rpm": 2291,
+"tctl_c": 53.875,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9919389997820516,
+"proc_wakeups_per_s": 138.8714599694871,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.14,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.625,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9937946103006329,
+"proc_wakeups_per_s": 138.13745083178938,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.063,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.625,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9883506508748935,
+"proc_wakeups_per_s": 138.36909112248497,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.427,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.875,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.991432569158744,
+"proc_wakeups_per_s": 138.80055968222405,
+"sys_cpu_pct": 1.6
+},
+{
+"ppt_w": 13.208,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.625,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.989296822415315,
+"proc_wakeups_per_s": 138.50155513814397,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.258,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.5,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9856169373700837,
+"proc_wakeups_per_s": 138.97198816918169,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.601,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.75,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9914036244318625,
+"proc_wakeups_per_s": 136.8137001715969,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.673,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.875,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9917932716909649,
+"proc_wakeups_per_s": 138.85105803673494,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.675,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.75,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 137.6406095863909,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.413,
+"fan1_rpm": 2391,
+"fan2_rpm": 2291,
+"tctl_c": 53.625,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9919529759057969,
+"proc_wakeups_per_s": 139.86536960271724,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.392,
+"fan1_rpm": 2391,
+"fan2_rpm": 2291,
+"tctl_c": 53.5,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 1.9804516254660147,
+"proc_wakeups_per_s": 139.62183959535392,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.298,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.5,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 137.4223231563225,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.035,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.5,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9888817864951668,
+"proc_wakeups_per_s": 139.43233189581838,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.182,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.5,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9870362812734595,
+"proc_wakeups_per_s": 139.17211565955768,
+"sys_cpu_pct": 1.6
+},
+{
+"ppt_w": 12.926,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9902493601522486,
+"proc_wakeups_per_s": 137.64466106116242,
+"sys_cpu_pct": 1.3
+}
+]
+},
+"child_output": [
+"{\"mode\": \"changed\", \"fps\": 20.0, \"anim\": \"fireflies\", \"elapsed_s\": 66.1, \"per_module\": {\"0:3.3:1.0\": {\"frames_in\": 1321, \"frames_sent\": 667, \"frames_dropped\": 654, \"commands\": 3911, \"timeouts\": 0, \"keepalives\": 0, \"sent_fps\": 10.09, \"commands_per_s\": 59.14}, \"0:4.2:1.0\": {\"frames_in\": 1321, \"frames_sent\": 679, \"frames_dropped\": 641, \"commands\": 3906, \"timeouts\": 0, \"keepalives\": 0, \"sent_fps\": 10.27, \"commands_per_s\": 59.07}}}"
+]
+},
+"old_engine_no_ui": {
+"main": {
+"summary": {
+"ppt_w": {
+"mean": 13.32,
+"median": 13.32,
+"max": 14.03
+},
+"fan1_rpm": {
+"mean": 2395.63,
+"median": 2397.0,
+"max": 2403
+},
+"fan2_rpm": {
+"mean": 2288.63,
+"median": 2291.0,
+"max": 2296
+},
+"tctl_c": {
+"mean": 53.26,
+"median": 53.25,
+"max": 54.12
+},
+"apu_c": {
+"mean": 52.8,
+"median": 53.0,
+"max": 53.0
+},
+"cpu_c": {
+"mean": 52.97,
+"median": 53.0,
+"max": 54.0
+},
+"proc_cpu_pct": {
+"mean": 0.58,
+"median": 0.99,
+"max": 1.98
+},
+"proc_wakeups_per_s": {
+"mean": 71.43,
+"median": 71.3,
+"max": 73.35
+},
+"sys_cpu_pct": {
+"mean": 1.36,
+"median": 1.3,
+"max": 2.4
+}
+},
+"samples": [
+{
+"ppt_w": 13.754,
+"fan1_rpm": 2403,
+"fan2_rpm": 2291,
+"tctl_c": 53.75,
+"apu_c": 53.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 0.9934445978581271,
+"proc_wakeups_per_s": 70.53456644792706,
+"sys_cpu_pct": 1.8
+},
+{
+"ppt_w": 13.662,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 71.46903836079748,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.339,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.990841495506217,
+"proc_wakeups_per_s": 73.32227066746,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 12.838,
+"fan1_rpm": 2403,
+"fan2_rpm": 2291,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 70.8607547107329,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 12.834,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.125,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9918109020304983,
+"proc_wakeups_per_s": 70.41857404416541,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.169,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 71.46500723902803,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.485,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.989548330169603,
+"proc_wakeups_per_s": 72.23702810238095,
+"sys_cpu_pct": 1.6
+},
+{
+"ppt_w": 13.256,
+"fan1_rpm": 2397,
+"fan2_rpm": 2280,
+"tctl_c": 53.125,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9839423956275692,
+"proc_wakeups_per_s": 70.84385248518512,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.51,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 72.3580209698251,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.611,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9868674031514303,
+"proc_wakeups_per_s": 70.06758562375148,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.519,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 71.29916005786926,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.299,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.989902147770224,
+"proc_wakeups_per_s": 73.2527589349965,
+"sys_cpu_pct": 1.6
+},
+{
+"ppt_w": 13.56,
+"fan1_rpm": 2403,
+"fan2_rpm": 2291,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 70.4053636907971,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.584,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9909201697435805,
+"proc_wakeups_per_s": 71.34625222153794,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.343,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.125,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 71.27372297253639,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 13.656,
+"fan1_rpm": 2403,
+"fan2_rpm": 2291,
+"tctl_c": 53.25,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9928920338740361,
+"proc_wakeups_per_s": 70.4953344050565,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.706,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9875682050373518,
+"proc_wakeups_per_s": 73.08004717276397,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.606,
+"fan1_rpm": 2391,
+"fan2_rpm": 2286,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9900087073821844,
+"proc_wakeups_per_s": 71.2806269315172,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 13.431,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.125,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 70.61354091749934,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.778,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9908684958079088,
+"proc_wakeups_per_s": 71.34253169816957,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.673,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 70.45065125456719,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.919,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.75,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 1.9824619717367382,
+"proc_wakeups_per_s": 73.35109295425934,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.586,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.625,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 71.5316206050862,
+"sys_cpu_pct": 1.1
+},
+{
+"ppt_w": 13.044,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9929513767728156,
+"proc_wakeups_per_s": 70.49954775086984,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.056,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.5,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 71.1507731171438,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.356,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9912712883068661,
+"proc_wakeups_per_s": 70.38026146978743,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.213,
+"fan1_rpm": 2391,
+"fan2_rpm": 2291,
+"tctl_c": 53.25,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 73.12892835311854,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 12.903,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.125,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 71.13106244311528,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.288,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.125,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9937840793418111,
+"proc_wakeups_per_s": 71.55245371261034,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.53,
+"fan1_rpm": 2397,
+"fan2_rpm": 2296,
+"tctl_c": 53.5,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 71.40303521012589,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 14.031,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 54.125,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 1.9760377950424806,
+"proc_wakeups_per_s": 72.12537951905048,
+"sys_cpu_pct": 1.6
+},
+{
+"ppt_w": 13.449,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.75,
+"apu_c": 53.0,
+"cpu_c": 54.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 71.30149299846171,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.238,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9883109264595454,
+"proc_wakeups_per_s": 71.15838670508761,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 13.301,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 70.43527119646777,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.025,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.125,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9879389810939516,
+"proc_wakeups_per_s": 71.13160663876445,
+"sys_cpu_pct": 1.1
+},
+{
+"ppt_w": 13.241,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.125,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 73.22035768575327,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.256,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.25,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9911923411763353,
+"proc_wakeups_per_s": 71.36584856469608,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.128,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.125,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 70.3048372288533,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.627,
+"fan1_rpm": 2403,
+"fan2_rpm": 2291,
+"tctl_c": 53.625,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9902809362771405,
+"proc_wakeups_per_s": 71.30022741195405,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.291,
+"fan1_rpm": 2249,
+"fan2_rpm": 2291,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.991672337341777,
+"proc_wakeups_per_s": 70.4087359512661,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.42,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 73.03635641427101,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 12.989,
+"fan1_rpm": 2403,
+"fan2_rpm": 2291,
+"tctl_c": 53.125,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9917016203404508,
+"proc_wakeups_per_s": 71.4025166645124,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 12.806,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.0,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 71.190472069644,
+"sys_cpu_pct": 1.1
+},
+{
+"ppt_w": 12.869,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.0,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9856399513400983,
+"proc_wakeups_per_s": 70.9660764964874,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 13.572,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 73.0756027593067,
+"sys_cpu_pct": 2.4
+},
+{
+"ppt_w": 13.521,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.5,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9919061814519068,
+"proc_wakeups_per_s": 70.42533888308532,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.359,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9899083819686907,
+"proc_wakeups_per_s": 71.27340350174566,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 13.17,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.992042396405359,
+"proc_wakeups_per_s": 71.42705254118577,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 12.796,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.0,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 70.21354378301801,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 12.965,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 52.875,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9884408690309547,
+"proc_wakeups_per_s": 73.14462430829059,
+"sys_cpu_pct": 1.1
+},
+{
+"ppt_w": 13.507,
+"fan1_rpm": 2391,
+"fan2_rpm": 2286,
+"tctl_c": 53.0,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 71.44968800088044,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.399,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9914945905673779,
+"proc_wakeups_per_s": 70.39611593028377,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.0,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.0,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 71.45099931579215,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 12.846,
+"fan1_rpm": 2403,
+"fan2_rpm": 2291,
+"tctl_c": 52.875,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.9895155650757637,
+"proc_wakeups_per_s": 73.22415181560645,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 12.902,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.0,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 69.99750800952818,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.029,
+"fan1_rpm": 2391,
+"fan2_rpm": 2280,
+"tctl_c": 53.0,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.9908552571248987,
+"proc_wakeups_per_s": 72.33243377011794,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.583,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.125,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 70.44559290186491,
+"sys_cpu_pct": 1.9
+},
+{
+"ppt_w": 13.244,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.0,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 1.9844750409663754,
+"proc_wakeups_per_s": 71.44110147478965,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 12.943,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 52.875,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 72.33297374321457,
+"sys_cpu_pct": 1.2
+},
+{
+"ppt_w": 12.992,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 52.875,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 0.0,
+"proc_wakeups_per_s": 71.13140101823261,
+"sys_cpu_pct": 1.3
+}
+]
+},
+"child_output": [
+"{\"stopped\": true}"
+]
+},
+"old_engine_with_ui_polling": {
+"main": {
+"summary": {
+"ppt_w": {
+"mean": 13.7,
+"median": 13.64,
+"max": 15.03
+},
+"fan1_rpm": {
+"mean": 2274.25,
+"median": 2239.0,
+"max": 2403
+},
+"fan2_rpm": {
+"mean": 2233.38,
+"median": 2286.0,
+"max": 2291
+},
+"tctl_c": {
+"mean": 52.91,
+"median": 53.0,
+"max": 53.88
+},
+"apu_c": {
+"mean": 52.48,
+"median": 52.0,
+"max": 53.0
+},
+"cpu_c": {
+"mean": 52.48,
+"median": 52.5,
+"max": 53.0
+},
+"proc_cpu_pct": {
+"mean": 3.47,
+"median": 2.98,
+"max": 4.95
+},
+"proc_wakeups_per_s": {
+"mean": 158.57,
+"median": 158.42,
+"max": 171.67
+},
+"sys_cpu_pct": {
+"mean": 1.46,
+"median": 1.4,
+"max": 2.8
+}
+},
+"samples": [
+{
+"ppt_w": 13.676,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.0,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 3.969647452349381,
+"proc_wakeups_per_s": 151.83901505236392,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.507,
+"fan1_rpm": 2244,
+"fan2_rpm": 2291,
+"tctl_c": 52.875,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 2.971320137608827,
+"proc_wakeups_per_s": 148.56600688044148,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.496,
+"fan1_rpm": 2239,
+"fan2_rpm": 2118,
+"tctl_c": 53.0,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 3.9692794008536483,
+"proc_wakeups_per_s": 171.67133408692013,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.493,
+"fan1_rpm": 2244,
+"fan2_rpm": 2123,
+"tctl_c": 53.0,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 3.9689316987758336,
+"proc_wakeups_per_s": 161.7339667251153,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.659,
+"fan1_rpm": 2239,
+"fan2_rpm": 2114,
+"tctl_c": 53.0,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 2.975704379544955,
+"proc_wakeups_per_s": 153.74472627648947,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.527,
+"fan1_rpm": 2239,
+"fan2_rpm": 2123,
+"tctl_c": 53.0,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 2.9678500696479557,
+"proc_wakeups_per_s": 159.27462040444016,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.343,
+"fan1_rpm": 2244,
+"fan2_rpm": 2114,
+"tctl_c": 52.875,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 3.968993086889849,
+"proc_wakeups_per_s": 157.76747520387136,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.795,
+"fan1_rpm": 2239,
+"fan2_rpm": 2109,
+"tctl_c": 53.125,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 3.9552888609893455,
+"proc_wakeups_per_s": 169.08859880729486,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 15.026,
+"fan1_rpm": 2239,
+"fan2_rpm": 2109,
+"tctl_c": 53.875,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 2.9782212567192494,
+"proc_wakeups_per_s": 158.8384670250265,
+"sys_cpu_pct": 2.8
+},
+{
+"ppt_w": 13.838,
+"fan1_rpm": 2239,
+"fan2_rpm": 2109,
+"tctl_c": 53.5,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 2.9726986228713153,
+"proc_wakeups_per_s": 167.46202242175062,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.668,
+"fan1_rpm": 2239,
+"fan2_rpm": 2118,
+"tctl_c": 53.125,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 3.96280065528517,
+"proc_wakeups_per_s": 155.5399257199432,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.361,
+"fan1_rpm": 2239,
+"fan2_rpm": 2109,
+"tctl_c": 52.625,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 2.969835596629455,
+"proc_wakeups_per_s": 165.32084821237285,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.471,
+"fan1_rpm": 2239,
+"fan2_rpm": 2118,
+"tctl_c": 52.25,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 4.954967913782403,
+"proc_wakeups_per_s": 158.55897324103677,
+"sys_cpu_pct": 1.6
+},
+{
+"ppt_w": 13.339,
+"fan1_rpm": 2244,
+"fan2_rpm": 2118,
+"tctl_c": 52.375,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 2.979265264128611,
+"proc_wakeups_per_s": 165.84576636982646,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.307,
+"fan1_rpm": 2244,
+"fan2_rpm": 2114,
+"tctl_c": 52.5,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 2.9765572778320126,
+"proc_wakeups_per_s": 159.74190724365118,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.519,
+"fan1_rpm": 2239,
+"fan2_rpm": 2114,
+"tctl_c": 52.75,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 3.967540389582565,
+"proc_wakeups_per_s": 156.71784538851117,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.596,
+"fan1_rpm": 2239,
+"fan2_rpm": 2118,
+"tctl_c": 53.0,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 2.9747069296438933,
+"proc_wakeups_per_s": 154.6847603414823,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 14.257,
+"fan1_rpm": 2239,
+"fan2_rpm": 2114,
+"tctl_c": 53.625,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 2.9728777966899123,
+"proc_wakeups_per_s": 164.49923808350835,
+"sys_cpu_pct": 1.6
+},
+{
+"ppt_w": 13.9,
+"fan1_rpm": 2239,
+"fan2_rpm": 2123,
+"tctl_c": 53.25,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 3.949050838812283,
+"proc_wakeups_per_s": 160.92382168160083,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.629,
+"fan1_rpm": 2244,
+"fan2_rpm": 2118,
+"tctl_c": 52.875,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 3.9625105568668277,
+"proc_wakeups_per_s": 153.54728407858943,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.294,
+"fan1_rpm": 2239,
+"fan2_rpm": 2109,
+"tctl_c": 52.5,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 2.961962296539766,
+"proc_wakeups_per_s": 159.94596401314723,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 12.713,
+"fan1_rpm": 2239,
+"fan2_rpm": 2286,
+"tctl_c": 52.25,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 3.9670433234557416,
+"proc_wakeups_per_s": 153.72292878390985,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.226,
+"fan1_rpm": 2234,
+"fan2_rpm": 2286,
+"tctl_c": 52.25,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 2.9747644927269357,
+"proc_wakeups_per_s": 156.67092995028514,
+"sys_cpu_pct": 1.6
+},
+{
+"ppt_w": 12.973,
+"fan1_rpm": 2239,
+"fan2_rpm": 2286,
+"tctl_c": 52.25,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 3.9636882751453455,
+"proc_wakeups_per_s": 156.56568686824187,
+"sys_cpu_pct": 1.6
+},
+{
+"ppt_w": 12.703,
+"fan1_rpm": 2239,
+"fan2_rpm": 2291,
+"tctl_c": 52.0,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 2.9687461772761603,
+"proc_wakeups_per_s": 157.34354739563636,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 12.729,
+"fan1_rpm": 2239,
+"fan2_rpm": 2291,
+"tctl_c": 52.0,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 3.963217033967763,
+"proc_wakeups_per_s": 160.51028987569427,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.355,
+"fan1_rpm": 2239,
+"fan2_rpm": 2291,
+"tctl_c": 52.125,
+"apu_c": 52.0,
+"cpu_c": 51.0,
+"proc_cpu_pct": 2.962368052146197,
+"proc_wakeups_per_s": 157.99296278113036,
+"sys_cpu_pct": 1.6
+},
+{
+"ppt_w": 13.907,
+"fan1_rpm": 2239,
+"fan2_rpm": 2291,
+"tctl_c": 52.375,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 3.9707075031059147,
+"proc_wakeups_per_s": 165.7770382546718,
+"sys_cpu_pct": 1.6
+},
+{
+"ppt_w": 13.622,
+"fan1_rpm": 2239,
+"fan2_rpm": 2286,
+"tctl_c": 52.375,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 3.9634372399221807,
+"proc_wakeups_per_s": 164.48264545677128,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.619,
+"fan1_rpm": 2239,
+"fan2_rpm": 2286,
+"tctl_c": 52.375,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 3.964222680217316,
+"proc_wakeups_per_s": 164.51524122901847,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.437,
+"fan1_rpm": 2244,
+"fan2_rpm": 2291,
+"tctl_c": 52.375,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 2.9624405873988526,
+"proc_wakeups_per_s": 160.95927191533633,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.462,
+"fan1_rpm": 2234,
+"fan2_rpm": 2286,
+"tctl_c": 52.5,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 2.9646959704936435,
+"proc_wakeups_per_s": 155.15242245583502,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.794,
+"fan1_rpm": 2244,
+"fan2_rpm": 2286,
+"tctl_c": 52.75,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 3.967668544296313,
+"proc_wakeups_per_s": 162.67441031614868,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.674,
+"fan1_rpm": 2239,
+"fan2_rpm": 2291,
+"tctl_c": 52.875,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 3.9609693683285374,
+"proc_wakeups_per_s": 156.4582900489771,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.256,
+"fan1_rpm": 2239,
+"fan2_rpm": 2286,
+"tctl_c": 52.75,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 2.974899573421906,
+"proc_wakeups_per_s": 157.6696773913609,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.342,
+"fan1_rpm": 2244,
+"fan2_rpm": 2286,
+"tctl_c": 52.875,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 2.9666582794053884,
+"proc_wakeups_per_s": 163.16620536729744,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.386,
+"fan1_rpm": 2239,
+"fan2_rpm": 2286,
+"tctl_c": 53.0,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 2.9645543415877467,
+"proc_wakeups_per_s": 149.21590185991644,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.772,
+"fan1_rpm": 2244,
+"fan2_rpm": 2291,
+"tctl_c": 53.125,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 3.951052691904133,
+"proc_wakeups_per_s": 155.07881815723707,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.839,
+"fan1_rpm": 2244,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 3.967974194583605,
+"proc_wakeups_per_s": 151.77501294282277,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.34,
+"fan1_rpm": 2239,
+"fan2_rpm": 2291,
+"tctl_c": 53.125,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 3.9607633513895384,
+"proc_wakeups_per_s": 158.4305340555814,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.146,
+"fan1_rpm": 2239,
+"fan2_rpm": 2286,
+"tctl_c": 52.875,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 2.964369447201581,
+"proc_wakeups_per_s": 158.09970385075087,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 13.289,
+"fan1_rpm": 2239,
+"fan2_rpm": 2291,
+"tctl_c": 52.875,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 2.9669276485932112,
+"proc_wakeups_per_s": 165.15897243835528,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.977,
+"fan1_rpm": 2239,
+"fan2_rpm": 2286,
+"tctl_c": 52.875,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 3.9650271717197665,
+"proc_wakeups_per_s": 158.6010868687905,
+"sys_cpu_pct": 2.0
+},
+{
+"ppt_w": 13.903,
+"fan1_rpm": 2244,
+"fan2_rpm": 2286,
+"tctl_c": 52.625,
+"apu_c": 52.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 2.977294482384821,
+"proc_wakeups_per_s": 158.78903906052366,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.743,
+"fan1_rpm": 2244,
+"fan2_rpm": 2286,
+"tctl_c": 53.75,
+"apu_c": 53.0,
+"cpu_c": 52.0,
+"proc_cpu_pct": 3.9687894949733864,
+"proc_wakeups_per_s": 160.735974546422,
+"sys_cpu_pct": 1.9
+},
+{
+"ppt_w": 14.569,
+"fan1_rpm": 2239,
+"fan2_rpm": 2286,
+"tctl_c": 53.75,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 2.9682826091141914,
+"proc_wakeups_per_s": 147.42470291933913,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.981,
+"fan1_rpm": 2239,
+"fan2_rpm": 2291,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 3.966555778691778,
+"proc_wakeups_per_s": 158.66223114767095,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 14.569,
+"fan1_rpm": 2239,
+"fan2_rpm": 2286,
+"tctl_c": 53.5,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 3.9604772058540205,
+"proc_wakeups_per_s": 158.41908823416068,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 14.284,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 2.972191958048919,
+"proc_wakeups_per_s": 166.4427496507393,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 14.24,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 2.968341988562437,
+"proc_wakeups_per_s": 155.34323073476855,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.903,
+"fan1_rpm": 2391,
+"fan2_rpm": 2286,
+"tctl_c": 53.0,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 2.976676185287213,
+"proc_wakeups_per_s": 165.7016409809868,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.932,
+"fan1_rpm": 2403,
+"fan2_rpm": 2291,
+"tctl_c": 53.0,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 2.977111195070816,
+"proc_wakeups_per_s": 156.79452294039731,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 14.077,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.125,
+"apu_c": 52.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 2.9718748245501074,
+"proc_wakeups_per_s": 163.45311535025454,
+"sys_cpu_pct": 1.6
+},
+{
+"ppt_w": 14.028,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.125,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 3.968728499022604,
+"proc_wakeups_per_s": 154.7804114618814,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 13.744,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.0,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 2.9716153795040006,
+"proc_wakeups_per_s": 145.60915359569697,
+"sys_cpu_pct": 1.3
+},
+{
+"ppt_w": 13.601,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.0,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 3.970209312122461,
+"proc_wakeups_per_s": 156.82326782883706,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 14.1,
+"fan1_rpm": 2391,
+"fan2_rpm": 2286,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 2.9766198742592254,
+"proc_wakeups_per_s": 154.7842334614807,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 14.77,
+"fan1_rpm": 2397,
+"fan2_rpm": 2291,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 3.968455327994039,
+"proc_wakeups_per_s": 156.7539854557644,
+"sys_cpu_pct": 1.5
+},
+{
+"ppt_w": 14.2,
+"fan1_rpm": 2403,
+"fan2_rpm": 2286,
+"tctl_c": 53.375,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 2.972804793652024,
+"proc_wakeups_per_s": 159.54052392599064,
+"sys_cpu_pct": 1.4
+},
+{
+"ppt_w": 14.197,
+"fan1_rpm": 2397,
+"fan2_rpm": 2286,
+"tctl_c": 53.25,
+"apu_c": 53.0,
+"cpu_c": 53.0,
+"proc_cpu_pct": 3.967557803546449,
+"proc_wakeups_per_s": 148.78341763299173,
+"sys_cpu_pct": 1.4
+}
+]
+},
+"ui_poller_only": {
+"ppt_w": {
+"mean": 13.97,
+"median": 13.89,
+"max": 14.36
+},
+"fan1_rpm": {
+"mean": 2397.8,
+"median": 2397,
+"max": 2403
+},
+"fan2_rpm": {
+"mean": 2287.93,
+"median": 2286,
+"max": 2291
+},
+"tctl_c": {
+"mean": 53.14,
+"median": 53.25,
+"max": 53.5
+},
+"apu_c": {
+"mean": 53.0,
+"median": 53.0,
+"max": 53.0
+},
+"cpu_c": {
+"mean": 52.73,
+"median": 53.0,
+"max": 53.0
+},
+"proc_cpu_pct": {
+"mean": 1.72,
+"median": 1.98,
+"max": 1.99
+},
+"proc_wakeups_per_s": {
+"mean": 38.41,
+"median": 38.54,
+"max": 39.74
+},
+"sys_cpu_pct": {
+"mean": 1.39,
+"median": 1.4,
+"max": 1.6
+}
+},
+"child_output": [
+"{\"requests_per_s\": 18.7, \"bytes_per_frame_response\": 3092}",
+"{\"stopped\": true}"
+]
+}
+}
